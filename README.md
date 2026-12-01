@@ -29,6 +29,9 @@
 sudo apt install default-jdk # for compiling and running Java app
 ```
 - A build tool such as Maven or Gradle.
+```
+sudo apt install maven
+```
 
 ## Quick Start
 
